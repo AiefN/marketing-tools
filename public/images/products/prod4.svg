@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="bg4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#331206" />
+      <stop offset="100%" stop-color="#140602" />
+    </radialGradient>
+    <linearGradient id="promo_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF176" />
+      <stop offset="50%" stop-color="#FFD54F" />
+      <stop offset="100%" stop-color="#FFB300" />
+    </linearGradient>
+    <linearGradient id="box" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6F00" />
+      <stop offset="50%" stop-color="#E65100" />
+      <stop offset="100%" stop-color="#BF360C" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="800" height="800" rx="40" fill="url(#bg4)" />
+
+  <!-- Sunburst Rays / Flash Promo Rays -->
+  <g opacity="0.12">
+    <path d="M 400 400 L 200 0 L 260 0 Z" fill="#FFC107" />
+    <path d="M 400 400 L 540 0 L 600 0 Z" fill="#FFC107" />
+    <path d="M 400 400 L 800 200 L 800 260 Z" fill="#FFC107" />
+    <path d="M 400 400 L 800 540 L 800 600 Z" fill="#FFC107" />
+    <path d="M 400 400 L 600 800 L 540 800 Z" fill="#FFC107" />
+    <path d="M 400 400 L 260 800 L 200 800 Z" fill="#FFC107" />
+    <path d="M 400 400 L 0 600 L 0 540 Z" fill="#FFC107" />
+    <path d="M 400 400 L 0 260 L 0 200 Z" fill="#FFC107" />
+  </g>
+
+  <!-- Packaging / Takeaway Gift Box -->
+  <rect x="220" y="240" width="360" height="340" rx="32" fill="url(#box)" stroke="#FFE082" stroke-width="6" />
+  
+  <!-- Pita Hadiah Emas Menyilang -->
+  <rect x="360" y="240" width="80" height="340" fill="url(#promo_gold)" />
+  <rect x="220" y="370" width="360" height="80" fill="url(#promo_gold)" />
+  
+  <!-- Pita Simpul Tengah -->
+  <circle cx="400" cy="410" r="55" fill="#FFE082" stroke="#FF8F00" stroke-width="4" />
+  <text x="400" y="420" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="28" font-weight="900" fill="#BF360C" text-anchor="middle">PROMO</text>
+
+  <!-- Bintang / Starburst Badge -->
+  <circle cx="250" cy="230" r="65" fill="#D50000" stroke="#FFFFFF" stroke-width="5" />
+  <text x="250" y="225" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle">DISKON</text>
+  <text x="250" y="255" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="26" font-weight="900" fill="#FFEB3B" text-anchor="middle">50%</text>
+
+  <!-- Stempel Halal & Higienis -->
+  <circle cx="550" cy="540" r="55" fill="#2E7D32" stroke="#FFFFFF" stroke-width="4" />
+  <text x="550" y="535" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF" text-anchor="middle">100%</text>
+  <text x="550" y="555" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF" text-anchor="middle">HALAL</text>
+
+  <!-- Badge Label "PESAN SEKARANG" -->
+  <rect x="200" y="670" width="400" height="60" rx="30" fill="#FF3D00" />
+  <text x="400" y="708" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">★ BURUAN PESAN HARI INI ★</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1F1610" />
+      <stop offset="100%" stop-color="#0A0604" />
+    </radialGradient>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6D4C41" />
+      <stop offset="50%" stop-color="#4E342E" />
+      <stop offset="100%" stop-color="#3E2723" />
+    </linearGradient>
+    <radialGradient id="steak" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#A52A2A" />
+      <stop offset="60%" stop-color="#7B1818" />
+      <stop offset="100%" stop-color="#4A0E0E" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="800" height="800" rx="40" fill="url(#bg2)" />
+
+  <!-- Talenan Kayu Estetik -->
+  <rect x="180" y="240" width="440" height="380" rx="28" fill="url(#wood)" stroke="#8D6E63" stroke-width="4" stroke-opacity="0.4" />
+  <rect x="200" y="260" width="400" height="340" rx="18" fill="none" stroke="#3E2723" stroke-width="2" />
+
+  <!-- Potongan Daging Sapi Premium -->
+  <path d="M 270 330 Q 380 280 470 310 Q 530 350 510 440 Q 480 500 370 490 Q 250 470 240 400 Z" fill="url(#steak)" stroke="#D32F2F" stroke-width="4" />
+  
+  <!-- Serat Marbling Daging (Wagyu Style) -->
+  <path d="M 300 350 Q 360 370 400 340" fill="none" stroke="#FFCDD2" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+  <path d="M 320 410 Q 380 390 450 420" fill="none" stroke="#FFCDD2" stroke-width="5" stroke-linecap="round" opacity="0.7" />
+  <path d="M 280 440 Q 340 450 410 450" fill="none" stroke="#FFCDD2" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+
+  <!-- Rempah Kluwek & Serai -->
+  <!-- Biji Kluwek Hitam Asli -->
+  <ellipse cx="270" cy="510" rx="40" ry="28" fill="#1C1C1E" stroke="#3A3A3C" stroke-width="3" />
+  <ellipse cx="260" cy="505" rx="30" ry="18" fill="#2C2C2E" />
+  <ellipse cx="530" cy="490" rx="35" ry="25" fill="#1C1C1E" stroke="#3A3A3C" stroke-width="3" />
+  
+  <!-- Batang Serai & Daun Jeruk -->
+  <line x1="220" y1="260" x2="360" y2="300" stroke="#8BC34A" stroke-width="8" stroke-linecap="round" />
+  <ellipse cx="490" cy="270" rx="25" ry="12" fill="#388E3C" transform="rotate(-30 490 270)" />
+  <ellipse cx="510" cy="285" rx="22" ry="10" fill="#4CAF50" transform="rotate(-15 510 285)" />
+
+  <!-- Badge Label "100% DAGING PILIHAN" -->
+  <rect x="210" y="670" width="380" height="60" rx="30" fill="#E65100" />
+  <text x="400" y="708" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">★ 100% DAGING SAPI EMPUK ★</text>
+</svg>

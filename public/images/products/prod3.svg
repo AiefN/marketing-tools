@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#24140D" />
+      <stop offset="100%" stop-color="#0E0704" />
+    </radialGradient>
+    <radialGradient id="egg_white" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#F5F5F5" />
+      <stop offset="80%" stop-color="#E0E0E0" />
+      <stop offset="100%" stop-color="#BDBDBD" />
+    </radialGradient>
+    <radialGradient id="yolk" cx="45%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#FF9800" />
+      <stop offset="60%" stop-color="#F57C00" />
+      <stop offset="100%" stop-color="#E65100" />
+    </radialGradient>
+    <linearGradient id="kerupuk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082" />
+      <stop offset="50%" stop-color="#FFD54F" />
+      <stop offset="100%" stop-color="#FFCA28" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="800" height="800" rx="40" fill="url(#bg3)" />
+
+  <!-- Piring Nasi Hangat -->
+  <circle cx="340" cy="400" r="180" fill="#212121" stroke="#FF7043" stroke-width="4" stroke-opacity="0.3" />
+  
+  <!-- Nasi Putih Pulen -->
+  <circle cx="340" cy="390" r="140" fill="#FAFAFA" />
+  <circle cx="320" cy="370" r="120" fill="#FFFFFF" />
+  <!-- Taburan Bawang Goreng di Atas Nasi -->
+  <circle cx="340" cy="360" r="5" fill="#BF360C" />
+  <circle cx="355" cy="370" r="6" fill="#D84315" />
+  <circle cx="330" cy="380" r="5" fill="#E64A19" />
+  <circle cx="345" cy="390" r="6" fill="#BF360C" />
+
+  <!-- Telur Asin Masir (Belah Dua) -->
+  <ellipse cx="500" cy="480" rx="90" ry="70" fill="url(#egg_white)" stroke="#78909C" stroke-width="3" />
+  <ellipse cx="490" cy="475" rx="55" ry="45" fill="url(#yolk)" stroke="#BF360C" stroke-width="2" />
+  <!-- Kilau Minyak Telur Asin Masir -->
+  <circle cx="475" cy="460" r="12" fill="#FFE082" opacity="0.6" />
+
+  <!-- Kerupuk Udang Renyah Gurih -->
+  <ellipse cx="510" cy="300" rx="110" ry="75" fill="url(#kerupuk)" stroke="#FFA000" stroke-width="4" transform="rotate(-20 510 300)" />
+  <path d="M 440 280 Q 510 260 580 300" fill="none" stroke="#FF8F00" stroke-width="4" opacity="0.6" />
+
+  <!-- Badge Label "PORSI LENGKAP" -->
+  <rect x="230" y="670" width="340" height="60" rx="30" fill="#D84315" />
+  <text x="400" y="708" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">★ PORSI KENYANG PUAS ★</text>
+</svg>
