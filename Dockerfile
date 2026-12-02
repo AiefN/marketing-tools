@@ -1,22 +1,19 @@
 FROM node:22-alpine AS assets
 WORKDIR /app
+ENV NPM_CONFIG_UPDATE_NOTIFIER=false
 COPY package.json package-lock.json ./
-RUN npm ci
+RUN npm ci --no-audit --no-fund
 COPY vite.config.js ./
 COPY resources ./resources
 RUN npm run build
 
-FROM php:8.3-apache
+FROM php:8.4-apache
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     git \
     unzip \
-    libpng-dev \
-    libonig-dev \
-    libxml2-dev \
     libzip-dev \
-    libsqlite3-dev \
-    && docker-php-ext-install mbstring bcmath gd zip pdo_sqlite pdo_mysql \
+    && docker-php-ext-install zip pdo_mysql \
     && a2enmod rewrite headers \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
